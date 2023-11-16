@@ -1,7 +1,7 @@
 Welcome to the SR2Essentials wiki!
 
-If you've made a Melonloader Mod and you want to add a console command, then add the SR2Essentials.dll as a dependency.
-Next copy this Template:
+If you've made a Melonloader Mod and you want to add a console command, then add the SR2Essentials.dll as a library.
+Next copy this class into your project:
 
     using SR2E;
     public class TemplateCommand : SR2CCommand
@@ -25,8 +25,8 @@ Next copy this Template:
     }
 
 
-Then register the command once using `SR2Console.RegisterCommand(SR2CCommand cmd)` after the the scenes "SystemCore","MainMenuCamera" have been loaded.
-For example in the Scene "CompanyLogoScene" (The next scene) in your Main Class
+Then register the command once using `SR2Console.RegisterCommand(SR2CCommand cmd)` after the the scenes "SystemCore" and"MainMenuCamera" have been loaded.
+You can do this for example in the Scene "CompanyLogoScene" (The next scene) in your main class:
 
         public override void OnSceneWasLoaded(int buildIndex, string sceneName)
         {
@@ -38,14 +38,14 @@ For example in the Scene "CompanyLogoScene" (The next scene) in your Main Class
 
 
 
-The ID is what the player should enter to execute your command. (Always lower case with no space) e.g "give"
+The **ID** is what the player should enter to execute your command. (Always lower case with no space) e.g "give"
 
-The Usage is what structure the user should follow. (<>is required, [] is optional) e.g "give <item> [amount]"
+The **Usage** is what structure the user should follow. (<>is required, [] is optional) e.g "give <item> [amount]"
 
-The Description is what the command does. e.g "Gives the Player Items"
+The **Description** is what the command does. e.g "Gives the Player Items"
 
 
-The args string array is every single other word typed after the Id. (The ID is not included!)
+The **args** string array is every single other word typed after the Id. (The ID is not included!)
 
 When the command is finished return true if it was successful. e.g The player got the items
 or return false if it wasn't successful. e.g The player used not enough arguments/Save Game is not loaded/ etc.
