@@ -3,7 +3,7 @@ Welcome to the SR2Essentials wiki!
 If you've made a Melonloader Mod and you want to add a console command, then add the SR2Essentials.dll as a dependency.
 Next copy this Template:
 
-    using Il2Cpp;
+    using SR2E;
     public class TemplateCommand : SR2CCommand
     {
         public override string ID { get; } = "test";
