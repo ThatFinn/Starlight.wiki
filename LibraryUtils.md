@@ -2,3 +2,4 @@
 
 There are many methods, fields, properties that are there for you to use.
 
+[CreateSlimeDef](https://github.com/ThatFinnDev/SR2Essentials/wiki/CreateSlimeDefFunction)
