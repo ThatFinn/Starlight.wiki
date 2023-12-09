@@ -27,7 +27,8 @@ public class SlimeMain : SR2EMod
     {
 	// Code that creates a slime
     }
-}```
+}
+```
 
 There are the MelonMod functions included, but here are some of the new `override void`s
 - `OnPlayerSceneLoaded`: Calls when `PlayerCore` scene loads
