@@ -1,4 +1,4 @@
-`CreateSlimeDef(string Name, Color32 VacColor, Sprite Icon,, string appearanceName, string RefID)`: 
+`CreateSlimeDef(string Name, Color32 VacColor, Sprite Icon, SlimeAppearance baseAppearance, string appearanceName, string RefID)`: 
 
 Creates and returns a new `SlimeDefinition`. 
 
@@ -6,7 +6,8 @@ Parameter information:
 - `Name` Slime definition name.
 - `VacColor` Color of vac slot filler.
 - `Icon` Icon inside vac.
-- `appearanceName` Name of appearance.
+- `baseAppearance` The appearance the slime is based off of.
+- `appearanceName` Name of the copied appearance.
 - `RefID` ID for saving.
 
 
