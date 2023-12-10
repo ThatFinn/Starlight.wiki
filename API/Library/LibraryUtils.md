@@ -2,6 +2,10 @@
 
 There are many methods, fields, properties that are there for you to use.
 
+When creating with this, you should use `using static SR2E.Library.LibraryUtils`
+
+## Functions
+
 [CreateSlimeDef](https://github.com/ThatFinnDev/SR2Essentials/wiki/CreateSlimeDefFunction)
 
 [AddTranslation](https://github.com/ThatFinnDev/SR2Essentials/wiki/AddTranslationFunction)
