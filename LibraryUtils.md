@@ -7,3 +7,5 @@ There are many methods, fields, properties that are there for you to use.
 [AddTranslation](https://github.com/ThatFinnDev/SR2Essentials/wiki/AddTranslationFunction)
 
 [CreateEatmap](https://github.com/ThatFinnDev/SR2Essentials/wiki/CreateEatmapFunction)
+
+[SpawnActor](https://github.com/ThatFinnDev/SR2Essentials/wiki/SpawnActorFunction)
