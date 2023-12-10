@@ -13,3 +13,5 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 [CreateEatmap](https://github.com/ThatFinnDev/SR2Essentials/wiki/CreateEatmapFunction)
 
 [SpawnActor](https://github.com/ThatFinnDev/SR2Essentials/wiki/SpawnActorFunction)
+
+[CreatePlortType](https://github.com/ThatFinnDev/SR2Essentials/wiki/CreatePlortTypeFunction)
