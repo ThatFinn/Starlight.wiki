@@ -12,3 +12,5 @@ Parameter information:
 
 
 Note, you have to set the prefab manually
+
+**MUST BE CALLED IN `SaveDirectorLoading`**
