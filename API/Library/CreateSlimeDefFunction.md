@@ -9,3 +9,6 @@ Parameter information:
 - `baseAppearance` Appearance that the slime is based off of.
 - `appearanceName` Name of copied appearance.
 - `RefID` ID for saving.
+
+
+Note, you have to set the prefab manually
