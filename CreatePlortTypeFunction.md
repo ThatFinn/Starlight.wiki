@@ -9,3 +9,6 @@ Parameter information:
 - `RefId` The saving ID.
 - `marketValue` Base value of the plort on the plort market.
 - `marketSaturation` The saturation of the plort on the plort market.
+
+
+Note, you have to set the prefab manually
