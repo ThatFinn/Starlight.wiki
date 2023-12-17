@@ -40,21 +40,13 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 `Transform.RemoveComponent<T>()` - Read above.
 
 `GetSlime(string name)` - Get an entry with the provided name from the [slimes IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/slimes-IdentifiableTypeGroup)
-
 `GetBaseSlime(string name)` - Get an entry with the provided name from the [baseSlimes IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/baseSlimes-IdentifiableTypeGroup)
-
 `GetLargo(string name)` - Get an entry with the provided name from the [largos IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/largos-IdentifiableTypeGroup)
-
 `GetPlort(string name)` - Get an entry with the provided name from the [plorts IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/plorts-IdentifiableTypeGroup)
-
 `GetCraft(string name)` - Get an entry with the provided name from the [crafts IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/crafts-IdentifiableTypeGroup)
-
 `GetFood(string name)` - Get an entry with the provided name from the [food IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/food-IdentifiableTypeGroup)
-
 `GetFruit(string name)` - Get an entry with the provided name from the [fruits IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/fruits-IdentifiableTypeGroup)
-
 `GetMeat(string name)` - Get an entry with the provided name from the [meat IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/meat-IdentifiableTypeGroup)
-
 `GetVeggie(string name)` - Get an entry with the provided name from the [veggies IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/veggies-IdentifiableTypeGroup)
 
 
