@@ -8,6 +8,8 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 
 [CreateSlimeDef](https://github.com/ThatFinnDev/SR2Essentials/wiki/CreateSlimeDefFunction)
 
+[AddStructure](https://github.com/ThatFinnDev/SR2Essentials/wiki/AddStructure)
+
 [AddTranslation](https://github.com/ThatFinnDev/SR2Essentials/wiki/AddTranslationFunction)
 
 [CreateEatmap](https://github.com/ThatFinnDev/SR2Essentials/wiki/CreateEatmapFunction)
