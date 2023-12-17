@@ -23,12 +23,12 @@ Next copy this class into your project:
     }
 
 
-Then register the command once using `SR2Console.RegisterCommand(SR2CCommand cmd)` after the the scenes "SystemCore" and"MainMenuCamera" have been loaded.
-You can do this for example in the Scene "CompanyLogoScene" (The next scene) in your main class:
+Then register the command once using `SR2Console.RegisterCommand(SR2CCommand cmd)`.
+You can do this for example in the Scene "SystemCore" in your main class:
 
         public override void OnSceneWasLoaded(int buildIndex, string sceneName)
         {
-            if (sceneName == "CompanyLogoScene")
+            if (sceneName == "SystemCore")
             {
                 SR2Console.RegisterCommand(new TemplateCommand());
             }
