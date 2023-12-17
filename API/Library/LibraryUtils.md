@@ -45,8 +45,11 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 `GetPlort(string name)` - Get an entry with the provided name from the [plorts IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/plorts-IdentifiableTypeGroup)
 `GetCraft(string name)` - Get an entry with the provided name from the [crafts IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/crafts-IdentifiableTypeGroup)
 `GetFood(string name)` - Get an entry with the provided name from the [food IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/food-IdentifiableTypeGroup)
+
 `GetFruit(string name)` - Get an entry with the provided name from the [fruits IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/fruits-IdentifiableTypeGro
+
 `GetMeat(string name)` - Get an entry with the provided name from the [meat IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/meat-IdentifiableTypeGroup)
+
 `GetVeggie(string name)` - Get an entry with the provided name from the [veggies IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/veggies-IdentifiableTypeGroup)
 
 
