@@ -27,12 +27,13 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 `Get<T>(string name)` - Run this to get any object using only its type and its name.
 
 `GameObject.getObjRec<T>(string name)` - Gets a child from the game object it's called on, only using its name and type.
-
 `Transform.getObjRec<T>(string name)` - Read above.
 
 `GameObject.getAllChildren()` - Returns a list of GameObject which are all children of this object.
-
 `Transform.getAllChildren()` - Read above.
+
+`GameObject.RemoveComponent<T>()` - Removes a component from a gameobject and returns true if it was successful.
+`Transform.RemoveComponent<T>()` - Read above.
 
 `Type.il2cppTypeof()` - Returns injected il2cpp type of type it's called in
 
