@@ -1,4 +1,6 @@
 `CreateEatmap(this SlimeDefinition def, SlimeEmotions.Emotion driver, float mindrive, IdentifiableType produce, IdentifiableType eat, IdentifiableType becomes)`:
+or
+`CreateEatmap(this SlimeDefinition def, SlimeEmotions.Emotion driver, float mindrive, IdentifiableType produce, IdentifiableType eat)`:
 
 Creates a Eatmap (`SlimeDiet.EatMapEntry`)
 
