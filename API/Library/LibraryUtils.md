@@ -24,6 +24,8 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 
 [CreatePlortType](https://github.com/ThatFinnDev/SR2Essentials/wiki/CreatePlortTypeFunction)
 
+[MelonPreferences_Entry.disableWarning](https://github.com/ThatFinnDev/SR2Essentials/wiki/MelonPreferences_Entry.disableWarning)
+
 `Get<T>(string name)` - Run this to get any object using only its type and its name.
 
 `GameObject.getObjRec<T>(string name)` - Gets a child from the game object it's called on, only using its name and type.
