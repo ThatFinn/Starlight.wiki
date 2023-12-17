@@ -35,3 +35,5 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 [plorts IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/plorts-IdentifiableTypeGroup)
 
 [crafts IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/crafts-IdentifiableTypeGroup)
+
+[weatherStates Il2CppArrayBase](https://github.com/ThatFinnDev/SR2Essentials/wiki/weatherStates-Il2CppArrayBase)
