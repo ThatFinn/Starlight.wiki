@@ -26,6 +26,8 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 
 [MelonPreferences_Entry.disableWarning](https://github.com/ThatFinnDev/SR2Essentials/wiki/MelonPreferences_Entry.disableWarning)
 
+`Type.il2cppTypeof()` - Returns injected il2cpp type of type it's called in
+
 `Get<T>(string name)` - Run this to get any object using only its type and its name.
 
 `GameObject.getObjRec<T>(string name)` - Gets a child from the game object it's called on, only using its name and type.
@@ -39,7 +41,6 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 
 `GetBaseSlime(string name)` - Get an entry with the provided name from the [slimes IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/slimes-IdentifiableTypeGroup)
 
-`Type.il2cppTypeof()` - Returns injected il2cpp type of type it's called in
 
 ## Variables
 
