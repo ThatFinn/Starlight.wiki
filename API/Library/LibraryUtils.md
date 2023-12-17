@@ -18,4 +18,4 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 
 ## Variables
 
-[CreatePlortType](https://github.com/ThatFinnDev/SR2Essentials/wiki/Variables)
+[slimes IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/slimes-IdentifiableTypeGroup)
