@@ -37,6 +37,8 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 `GameObject.RemoveComponent<T>()` - Removes a component from a gameobject and returns true if it was successful.
 `Transform.RemoveComponent<T>()` - Read above.
 
+`GetBaseSlime(string name)` - Get an entry with the provided name from the [slimes IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/slimes-IdentifiableTypeGroup)
+
 `Type.il2cppTypeof()` - Returns injected il2cpp type of type it's called in
 
 ## Variables
