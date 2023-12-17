@@ -7,4 +7,4 @@ This is way less computationally expensive then Get<T>(), but it only allows you
 
 **MUST BE CALLED IN `SaveDirectorLoading` OR LATER**
 
-If you need members of the group earlier, use Get<SlimeDefinition>(slime);
+If you need members of the group earlier, use Get<SlimeDefinition>(name);
