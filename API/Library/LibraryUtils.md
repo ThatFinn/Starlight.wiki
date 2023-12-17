@@ -26,13 +26,13 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 
 `Get<T>(string name)` - Run this to get any object using only its type and its name.
 
-`GameObject.getObjRec<T>(string name)` - Gets a child from the game object its called on, only using its name and type.
+`GameObject.getObjRec<T>(string name)` - Gets a child from the game object it's called on, only using its name and type.
 `Transform.getObjRec<T>(string name)` - Read above.
 
 `GameObject.getAllChildren()` - Returns a list of GameObject which are all children of this object.
 `Transform.getAllChildren()` - Read above.
 
-`inGame` - Use this boolean to tell if the game is loaded in. (in gameplay, such as on the ranch)
+`Type.il2cppTypeof()` - Returns injected il2cpp type of type it's called in
 
 ## Variables
 
@@ -55,3 +55,5 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 [crafts IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/crafts-IdentifiableTypeGroup)
 
 [weatherStates Il2CppArrayBase WeatherStateDefinition](https://github.com/ThatFinnDev/SR2Essentials/wiki/weatherStates-Il2CppArrayBase-WeatherStateDefinition-)
+
+`inGame` - Use this boolean to tell if the game is loaded in. (in gameplay, such as on the ranch)
