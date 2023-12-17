@@ -19,3 +19,19 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 ## Variables
 
 [slimes IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/slimes-IdentifiableTypeGroup)
+
+[baseSlimes IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/baseSlimes-IdentifiableTypeGroup)
+
+[largos IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/largos-IdentifiableTypeGroup)
+
+[meat IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/meat-IdentifiableTypeGroup)
+
+[food IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/food-IdentifiableTypeGroup)
+
+[veggies IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/veggies-IdentifiableTypeGroup)
+
+[fruits IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/fruits-IdentifiableTypeGroup)
+
+[plorts IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/plorts-IdentifiableTypeGroup)
+
+[crafts IdentifiableTypeGroup](https://github.com/ThatFinnDev/SR2Essentials/wiki/crafts-IdentifiableTypeGroup)
