@@ -29,7 +29,7 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 
 [MakeSellable](https://github.com/ThatFinnDev/SR2Essentials/wiki/MakeSellableFunction)
 
-`IdentifiableType.MakeNOTSellable()` - Makes an IdentifiableType not sellable
+[MakeNOTSellable](https://github.com/ThatFinnDev/SR2Essentials/wiki/MakeNOTSellableFunction)
 
 `Type.il2cppTypeof()` - Returns injected il2cpp type of type it's called in
 
