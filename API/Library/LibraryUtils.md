@@ -15,3 +15,7 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 [SpawnActor](https://github.com/ThatFinnDev/SR2Essentials/wiki/SpawnActorFunction)
 
 [CreatePlortType](https://github.com/ThatFinnDev/SR2Essentials/wiki/CreatePlortTypeFunction)
+
+## Variables
+
+[CreatePlortType](https://github.com/ThatFinnDev/SR2Essentials/wiki/Variables)
