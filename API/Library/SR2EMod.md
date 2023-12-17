@@ -1,4 +1,4 @@
-# The api documentation for this topic is changed for most commits, and the full release does not always include stuff shown in the docs.
+## THIS PAGE IS CURRENTLY UNDER CONSTRUCTION!
 
 The `SR2EMod` class is a class that is used like `MelonMod`.
 Here is a example of a mod using SR2E's mod class:
