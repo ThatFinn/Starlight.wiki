@@ -27,8 +27,7 @@ When creating with this, you should use `using static SR2E.Library.LibraryUtils`
 
 [MelonPreferences_Entry.disableWarning](https://github.com/ThatFinnDev/SR2Essentials/wiki/MelonPreferences_Entry.disableWarning)
 
-
-`IdentifiableType.MakeSellable(this IdentifiableType ident, float marketValue, float marketSaturation, bool hideInMarket=false)` - Makes an IdentifiableType sellable
+[MakeSellable](https://github.com/ThatFinnDev/SR2Essentials/wiki/MakeSellableFunction)
 
 `IdentifiableType.MakeNOTSellable()` - Makes an IdentifiableType not sellable
 
