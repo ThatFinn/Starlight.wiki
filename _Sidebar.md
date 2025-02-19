@@ -1,1 +1,1 @@
-[Home](https://github.com/ThatFinnDev/SR2Essentials/wiki)
+[Docs](https://sr2e.thatfinn.dev/docs)
