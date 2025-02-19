@@ -1,1 +1,0 @@
-`IdentifiableType.MakeNOTSellable()` - Hides a Identifiable type from the market
